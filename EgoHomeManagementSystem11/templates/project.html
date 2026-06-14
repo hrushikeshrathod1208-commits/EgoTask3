@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Project Details</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+    padding:20px;
+}
+
+.container{
+    width:800px;
+    max-width:95%;
+}
+
+.box{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+    animation:fadeIn 0.8s ease;
+}
+
+h1{
+    color:white;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+h3{
+    color:#38bdf8;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+p{
+    color:#e2e8f0;
+    font-size:17px;
+    margin:12px 0;
+    line-height:28px;
+}
+
+.module{
+    background:rgba(255,255,255,0.05);
+    padding:12px;
+    border-radius:10px;
+    margin:10px 0;
+    color:white;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    margin-top:20px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0284c7;
+    transform:translateY(-3px);
+}
+
+a{
+    text-decoration:none;
+}
+
+.footer{
+    text-align:center;
+    color:#94a3b8;
+    margin-top:20px;
+    font-size:14px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="box">
+
+        <h1>📁 NGO Home Management System</h1>
+
+        <h3>Project Information</h3>
+
+        <p><b>Project Name:</b> NGO Home Management System</p>
+
+        <p><b>Technology Used:</b> Python, Flask, SQLite, HTML, CSS</p>
+
+        <p>
+            <b>Purpose:</b> To manage NGO homes, donations,
+            beneficiary information and organizational activities
+            efficiently through a web-based system.
+        </p>
+
+        <p><b>Modules Included:</b></p>
+
+        <div class="module">🏡 Home Management</div>
+
+        <div class="module">🏢 About NGO</div>
+
+        <div class="module">❤️ Donation Management</div>
+
+        <div class="module">🔐 User Authentication</div>
+
+        <div class="module">📁 Project Information</div>
+
+        <a href="/dashboard">
+            <button>⬅ Back Dashboard</button>
+        </a>
+
+        <div class="footer">
+            © 2026 NGO Home Management System | Developed by Hrushikesh Rathod
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
